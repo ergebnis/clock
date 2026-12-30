@@ -35,7 +35,8 @@
     "phpstan/phpstan-deprecation-rules": "^2.0.7",
     "phpstan/phpstan-phpunit": "^2.1.11",
     "phpstan/phpstan-strict-rules": "^2.1.3",
-    "phpunit/phpunit": "^9.6.34"
+    "phpunit/phpunit": "^9.6.34",
+    "shipmonk/composer-dependency-analyser": "^1.8.4"
   },
   "provide": {
     "psr/clock-implementation": "1.0.0"
